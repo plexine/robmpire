@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/screens.rpy", line 8: expected statement.
+    properties gui.text_properties("input")
+                  ^
+
+Ren'Py Version: Ren'Py 8.3.4.24120703
+Wed Sep 17 17:18:45 2025
